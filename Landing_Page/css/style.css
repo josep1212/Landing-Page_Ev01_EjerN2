@@ -1,0 +1,218 @@
+.body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+#encabezado {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#encabezado .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#encabezado .logo {
+  font-size: 1.1rem;
+  color: #333;
+  text-decoration: none;
+}
+
+#encabezado .menu-links a {
+  color: #555;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+#encabezado .menu-links a:hover {
+  color: #1d1d89;
+}
+
+.icono-logo {
+  color: #212f88;
+}
+
+.carousel-item {
+  height: 500px;
+  background-color: #0a0c48;
+}
+
+.slide-2 { background-color: #231778; }
+.slide-3 { background-color: #0f0f6e; }
+
+.carousel-caption-custom {
+  position: absolute;
+  left: 10%;
+  top: 30%;
+  color: white;
+}
+
+.carousel-caption-custom h1 {
+  font-size: 2.5rem;
+}
+
+.carousel-caption-custom em {
+  color: #9FE1CB;
+  font-style: normal;
+}
+
+.badge-slide {
+  background-color: rgba(255,255,255,0.2);
+  color: white;
+  border: 1px solid white;
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 0.8rem;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.seccion-disciplinas {
+  background-color: white;
+}
+
+.etiqueta-seccion {
+  background-color: #E1F5EE;
+  color: #0f176e;
+  font-size: 0.78rem;
+  font-weight: bold;
+  padding: 4px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.card-disciplina {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+.card-disciplina:hover {
+  transform: translateY(-5px);
+  border-color: #241d9e;
+}
+
+.icono-disciplina {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #E1F5EE;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.icono-disciplina i {
+  font-size: 1.5rem;
+  color: #1d249e;
+}
+
+.seccion-planes {
+  background-color: #f8f9fa;
+}
+
+.card-plan {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  position: relative;
+  overflow: visible;
+}
+
+.card-plan-destacado {
+  border: 2px solid #1d289e;
+}
+
+.badge-popular {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #1d249e;
+  color: white;
+  font-size: 0.78rem;
+  padding: 4px 18px;
+  border-radius: 20px;
+}
+
+.plan-precio {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.plan-periodo {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.plan-lista {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.plan-lista li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+.plan-lista li i {
+  color: #241d9e;
+  margin-right: 6px;
+}
+
+.footer-principal {
+  background-color: #1a1a1a;
+  color: #ccc;
+}
+
+.footer-link {
+  color: #888;
+  text-decoration: none;
+  font-size: 1.2rem;
+  margin-left: 10px;
+}
+
+.footer-link:hover {
+  color: #1d269e;
+}
+
+.btn-verde {
+  background-color: #4457aa;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-verde:hover {
+  background-color: #1f1d83;
+  color: white;
+}
+
+.btn-outline-verde {
+  background-color: transparent;
+  color: #412ebf;
+  border: 2px solid #352ba1;
+  border-radius: 8px;
+  padding: 10px 24px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-outline-verde:hover {
+  background-color: #251272;
+  color: white;
+}
